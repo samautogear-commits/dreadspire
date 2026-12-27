@@ -2,7 +2,7 @@
 
 An original castle adventure for Windows, like the old point and click games. 69 rooms, 42 items and magic words, and more than 90 ways to fail. Try Again costs nothing. The game can read its story aloud.
 
-[Play or download it on our website](https://samautogear-commits.github.io/dreadspire/) · [Download for Windows](../../releases/latest)
+**[Play it now in your browser](https://samautogear-commits.github.io/dreadspire/play.html)** · [Pictures and film](https://samautogear-commits.github.io/dreadspire/) · [Download for Windows](../../releases/latest)
 
 Found a bug? Write it under [Issues](../../issues). Made with the help of AI.
 
